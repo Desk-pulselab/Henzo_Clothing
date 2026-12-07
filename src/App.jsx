@@ -17,7 +17,7 @@ function StoreHeader({ onCartOpen }) {
         <span className="brand-wordmark">Henzo Clothing<span>.</span></span>
         <span className="brand-caption">INDEPENDENT CLOTHING · ISSUE 01</span>
       </a>
-      <div className="header-note">MADE FOR THE IN-BETWEEN</div>
+      <div className="header-note">SPRING / SUMMER 2026 · NEW COLLECTION</div>
       <button className="cart-trigger" onClick={onCartOpen} aria-label={`Open bag, ${cart.length} items`}>
         <span>YOUR BAG</span>
         <span className="cart-count">{String(cart.length).padStart(2, '0')}</span>
@@ -46,7 +46,7 @@ function ProductIndex() {
           </button>
         ))}
       </div>
-      <div className="index-footnote">3 PIECES<br />ONE SMALL WARDROBE</div>
+      <div className="index-footnote">THREE EVERYDAY<br />ESSENTIALS</div>
     </nav>
   )
 }
@@ -61,11 +61,11 @@ function ProductStage() {
       <div className="stage-graphic" aria-hidden="true">
         <span className="graphic-ring" />
         <span className="graphic-crosshair">+</span>
-        <span className="graphic-vertical">N.F. — GARMENT STUDIES</span>
+        <span className="graphic-vertical">HENZO CLOTHING</span>
       </div>
       <div className="stage-topline">
         <span>OBJECT STUDY <b>/{String(products.indexOf(selectedProduct) + 1).padStart(2, '0')}</b></span>
-        <span>TURN TO INSPECT <i>↻</i></span>
+        <span>360° PRODUCT VIEW</span>
       </div>
       <div className="stage-canvas">
         <Canvas
@@ -97,7 +97,7 @@ function ProductStage() {
         </Canvas>
       </div>
       <div className="stage-bottomline">
-        <span>DRAG TO TURN · SCROLL TO COME CLOSER</span>
+        <span>DRAG TO ROTATE · SCROLL TO ZOOM</span>
         <span>01 — 03</span>
       </div>
     </section>
@@ -125,7 +125,7 @@ function ProductDetails({ onAddToCart }) {
         </motion.div>
       </AnimatePresence>
 
-      <div className="price-line"><span>THE PIECE</span><strong>${selectedProduct.price.toFixed(2)}</strong></div>
+      <div className="price-line"><span>PRICE</span><strong>${selectedProduct.price.toFixed(2)}</strong></div>
 
       <section className="choice-section">
         <div className="choice-heading"><span>01 — COLOUR</span><span className="choice-value">{colorName}</span></div>
@@ -163,7 +163,7 @@ function ProductDetails({ onAddToCart }) {
       <button className="add-button" onClick={onAddToCart}>
         <span>ADD TO BAG</span><span>—</span><span>${selectedProduct.price.toFixed(2)} <i>↗</i></span>
       </button>
-      <p className="shipping-note">A little note: shipping is on us over $150.</p>
+      <p className="shipping-note">Shipping calculated at checkout.</p>
     </aside>
   )
 }
@@ -239,13 +239,13 @@ function Storefront() {
       <StoreHeader onCartOpen={() => setCartOpen(true)} />
       <section className="editorial-intro" aria-label="Collection introduction">
         <div>
-          <p className="intro-kicker">A SMALL WARDROBE STUDY <span>— SPRING / 26</span></p>
-          <h1>For the long<br /><em>way round.</em></h1>
+          <p className="intro-kicker">SPRING / SUMMER 2026 <span>— COLLECTION 01</span></p>
+          <h1>Everyday<br /><em>essentials.</em></h1>
         </div>
         <div className="intro-note">
-          <span className="note-mark" aria-hidden="true">✳</span>
-          <p>Good clothes for ordinary days. Three familiar shapes, made to be reached for again.</p>
-          <span className="note-signoff">A NOTE FROM HENZO CLOTHING</span>
+          <span className="note-mark" aria-hidden="true" />
+          <p>Three wardrobe essentials. Choose a colour and size, then explore each piece in 3D.</p>
+          <span className="note-signoff">THE HENZO CLOTHING COLLECTION</span>
         </div>
       </section>
       <main className="store-layout" id="collection">
@@ -255,7 +255,7 @@ function Storefront() {
       </main>
       <footer className="page-footer">
         <span>HENZO CLOTHING — CLOTHING FOR KEEPING</span>
-        <span>THOUGHTFULLY MADE · WORN OFTEN</span>
+        <span>DESIGNED FOR EVERYDAY WEAR</span>
         <span>EST. 2026</span>
       </footer>
       <CartDrawer open={cartOpen} onClose={() => setCartOpen(false)} />
