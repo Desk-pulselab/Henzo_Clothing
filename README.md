@@ -1,6 +1,6 @@
 # Henzo_Clothing
 
-NEAR FORM — an interactive 3D clothing store demo.
+Henzo Clothing — an interactive 3D clothing store demo.
 
 ## Run locally
 

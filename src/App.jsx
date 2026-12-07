@@ -13,8 +13,8 @@ function StoreHeader({ onCartOpen }) {
 
   return (
     <header className="store-header">
-      <a className="brand" href="/" aria-label="Near Form home">
-        <span className="brand-wordmark">near form<span>.</span></span>
+      <a className="brand" href="/" aria-label="Henzo Clothing home">
+        <span className="brand-wordmark">Henzo Clothing<span>.</span></span>
         <span className="brand-caption">INDEPENDENT CLOTHING · ISSUE 01</span>
       </a>
       <div className="header-note">MADE FOR THE IN-BETWEEN</div>
@@ -245,7 +245,7 @@ function Storefront() {
         <div className="intro-note">
           <span className="note-mark" aria-hidden="true">✳</span>
           <p>Good clothes for ordinary days. Three familiar shapes, made to be reached for again.</p>
-          <span className="note-signoff">A NOTE FROM NEAR FORM</span>
+          <span className="note-signoff">A NOTE FROM HENZO CLOTHING</span>
         </div>
       </section>
       <main className="store-layout" id="collection">
@@ -254,7 +254,7 @@ function Storefront() {
         <ProductDetails onAddToCart={handleAddToCart} />
       </main>
       <footer className="page-footer">
-        <span>NEAR FORM — CLOTHING FOR KEEPING</span>
+        <span>HENZO CLOTHING — CLOTHING FOR KEEPING</span>
         <span>THOUGHTFULLY MADE · WORN OFTEN</span>
         <span>EST. 2026</span>
       </footer>
